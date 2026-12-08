@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #f4f7f3;
+  --color-surface: #ffffff;
+  --color-mist: #e8f0e8;
+  --color-sage-soft: #d7e4d8;
+  --color-sage: #5c7d6b;
+  --color-forest-mid: #24523f;
+  --color-forest: #173529;
+  --color-forest-deep: #0f261d;
+  --color-ink: #162a21;
+  --color-ink-muted: #465d52;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  ::selection {
+    background-color: #c7ddc9;
+    color: #162a21;
+  }
+}
+
+.botanical-backdrop {
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(140, 179, 152, 0.18), transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(36, 82, 63, 0.08), transparent 38%);
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10.5pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
