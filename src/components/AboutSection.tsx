@@ -15,7 +15,7 @@ export function AboutSection() {
             <div className="px-5 py-4">
               <p className="text-xs font-semibold text-sage">UNESP Assis · 2022 a 2026</p>
               <p className="mt-1 text-sm text-ink-muted">
-                Cinco anos de formação em universidade pública com prática supervisionada desde o segundo ano.
+                Cinco anos em universidade pública, com prática supervisionada desde o segundo ano.
               </p>
             </div>
           </div>
@@ -24,7 +24,7 @@ export function AboutSection() {
         <div className="lg:col-span-7">
           <p className="text-xs font-semibold tracking-[0.16em] text-sage uppercase">Quem é a Nicoli</p>
           <h2 className="mt-2 font-serif text-3xl font-medium tracking-tight text-forest sm:text-4xl">
-            Escuta singular, responsabilidade ética e experiência em contextos diversos
+            Uma formação feita na prática, em serviços bem diferentes
           </h2>
 
           <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-muted">
@@ -51,7 +51,7 @@ export function AboutSection() {
 
           <div className="mt-8">
             <h3 className="text-xs font-semibold tracking-[0.14em] text-sage uppercase">
-              Competências desenvolvidas na prática
+              O que aprendi a fazer na prática
             </h3>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
               {profile.coreCompetencies.map((competency) => (

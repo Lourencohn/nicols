@@ -1,9 +1,7 @@
 import { ArrowDownRight, CalendarClock, ExternalLink, GraduationCap, MapPin, MessageCircle } from 'lucide-react'
-import { profile } from '../data/profile'
+import { profile, whatsappUrl } from '../data/profile'
 
 export function Hero() {
-  const whatsappUrl = `https://wa.me/${profile.phoneDigits}?text=${encodeURIComponent(profile.whatsappMessage)}`
-
   return (
     <section id="inicio" className="botanical-backdrop relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-12">

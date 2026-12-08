@@ -26,11 +26,11 @@ export function MomentsGallery() {
         <div className="max-w-2xl">
           <p className="text-xs font-semibold tracking-[0.16em] text-sage uppercase">Registros da formação</p>
           <h2 className="mt-2 font-serif text-3xl font-medium tracking-tight text-forest sm:text-4xl">
-            Momentos reais que marcam esse percurso
+            Fotos da graduação
           </h2>
           <p className="mt-3 text-base leading-relaxed text-ink-muted">
-            Clique em qualquer fotografia para ampliar o registro da graduação, do estágio hospitalar,
-            dos eventos na UNESP e da Humanus Empresa Júnior.
+            Clique numa foto para ampliar. Tem a formatura, o hospital, uma fala no auditório da UNESP
+            e a Humanus Empresa Júnior.
           </p>
         </div>
 

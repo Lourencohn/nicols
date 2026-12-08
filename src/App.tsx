@@ -5,7 +5,7 @@ import { PracticeExplorer } from './components/PracticeExplorer'
 import { TimelineSection } from './components/TimelineSection'
 import { AcademicSection } from './components/AcademicSection'
 import { MomentsGallery } from './components/MomentsGallery'
-import { ContactSection } from './components/ContactSection'
+import { Footer } from './components/Footer'
 
 export function App() {
   return (
@@ -19,7 +19,7 @@ export function App() {
         <AcademicSection />
         <MomentsGallery />
       </main>
-      <ContactSection />
+      <Footer />
     </div>
   )
 }

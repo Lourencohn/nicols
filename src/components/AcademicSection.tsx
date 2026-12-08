@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Award, ChevronDown, ChevronUp, ExternalLink, Globe, GraduationCap, Search } from 'lucide-react'
 import { academicEvents, educationItems, languages, organizedEvents, profile } from '../data/profile'
 
-const yearFilters = ['Todos', 2025, 2024, 2023, 2022] as const
+const yearFilters = ['Todos', 2026, 2025, 2024, 2023, 2022] as const
 
 export function AcademicSection() {
   const [selectedYear, setSelectedYear] = useState<(typeof yearFilters)[number]>('Todos')
@@ -33,7 +33,7 @@ export function AcademicSection() {
               Formação, idiomas e produção acadêmica
             </p>
             <h2 className="mt-2 font-serif text-3xl font-medium tracking-tight text-forest sm:text-4xl">
-              Base acadêmica verificada no Currículo Lattes
+              O que está no Lattes e nos certificados
             </h2>
           </div>
 
@@ -124,7 +124,7 @@ export function AcademicSection() {
             <div className="print-break-avoid rounded-2xl border border-sage-soft bg-surface p-6">
               <div className="flex items-center gap-2 text-sm font-semibold text-forest">
                 <Award className="h-4 w-4 text-forest-mid" />
-                <span>Organização de eventos científicos</span>
+                <span>Organização, monitoria e trabalho apresentado</span>
               </div>
 
               <div className="mt-4 space-y-4">
@@ -202,7 +202,10 @@ export function AcademicSection() {
                 >
                   <div>
                     <p className="text-sm font-medium text-ink">{event.title}</p>
-                    <p className="mt-1 text-xs text-sage">{event.category}</p>
+                    <p className="mt-1 text-xs text-sage">
+                      {event.category}
+                      {event.hours !== undefined && ` · ${event.hours} horas`}
+                    </p>
                   </div>
                   <span className="shrink-0 rounded-full bg-mist px-2.5 py-0.5 text-xs font-semibold text-forest">
                     {event.year}

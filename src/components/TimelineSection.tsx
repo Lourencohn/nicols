@@ -8,11 +8,11 @@ export function TimelineSection() {
         <div className="max-w-2xl">
           <p className="text-xs font-semibold tracking-[0.16em] text-sage uppercase">Linha do tempo</p>
           <h2 className="mt-2 font-serif text-3xl font-medium tracking-tight text-forest sm:text-4xl">
-            De Birigui à UNESP de Assis, e de volta pronta para atuar em 2027
+            De Birigui para Assis e de volta para Birigui
           </h2>
           <p className="mt-3 text-base leading-relaxed text-ink-muted">
-            Cada etapa somou uma camada à minha formação: base administrativa, escuta em sala de aula,
-            prática hospitalar, clínica-escola, políticas públicas e gestão de pessoas.
+            Cada fase trouxe uma parte da minha formação. Primeiro a base em Administração, depois a
+            escola, a clínica-escola, o hospital, o SUS e a gestão de pessoas.
           </p>
         </div>
 

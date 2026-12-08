@@ -1,13 +1,12 @@
 import { useState } from 'react'
 import { Menu, Printer, X } from 'lucide-react'
-import { profile } from '../data/profile'
+import { profile, whatsappUrl } from '../data/profile'
 
 const navItems = [
   { href: '#sobre', label: 'Sobre' },
   { href: '#areas', label: 'Áreas de vivência' },
   { href: '#trajetoria', label: 'Trajetória' },
   { href: '#formacao', label: 'Formação e Lattes' },
-  { href: '#contato', label: 'Contato' },
 ]
 
 export function Header() {
@@ -55,7 +54,9 @@ export function Header() {
             <span>Imprimir / PDF</span>
           </button>
           <a
-            href="#contato"
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
             className="rounded-full bg-forest px-4 py-2 text-xs font-semibold text-canvas transition-colors hover:bg-forest-mid"
           >
             Conversar
@@ -96,11 +97,13 @@ export function Header() {
                 <span>Imprimir / PDF</span>
               </button>
               <a
-                href="#contato"
+                href={whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
                 onClick={() => setMenuOpen(false)}
                 className="inline-flex flex-1 items-center justify-center rounded-full bg-forest px-4 py-2.5 text-xs font-semibold text-canvas"
               >
-                Contato
+                Conversar
               </a>
             </div>
           </nav>

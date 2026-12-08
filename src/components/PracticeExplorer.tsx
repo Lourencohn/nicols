@@ -91,11 +91,10 @@ export function PracticeExplorer() {
               Áreas de atuação e estágios
             </p>
             <h2 className="mt-2 font-serif text-3xl font-medium tracking-tight text-forest sm:text-4xl">
-              Quatro frentes vividas na prática, com abertura igual para 2027
+              Onde já atuei, separado por área
             </h2>
             <p className="mt-3 text-base leading-relaxed text-ink-muted">
-              Escolha uma frente abaixo conforme a vaga ou instituição para explorar os estágios,
-              projetos de extensão e competências desenvolvidas em cada contexto.
+              Escolha uma área para ver os estágios, os projetos de extensão e o que fiz em cada lugar.
             </p>
           </div>
 
@@ -109,7 +108,7 @@ export function PracticeExplorer() {
             }`}
           >
             <LayoutGrid className="h-3.5 w-3.5" />
-            <span>{selectedArea === 'todas' ? 'Voltar para visão por aba' : 'Ver todas as 4 frentes'}</span>
+            <span>{selectedArea === 'todas' ? 'Ver uma área por vez' : 'Ver todas as áreas'}</span>
           </button>
         </div>
 
